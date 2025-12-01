@@ -1,0 +1,27 @@
+import ArgumentParser
+
+@main
+struct advent_of_code_2025: ParsableCommand {
+    @Option(help: "The day of Advent of Code to run.")
+    public var day: String
+
+    public func run() {
+        print("Running Advent of Code Day " + self.day)
+
+        switch Int(self.day) {
+        case 1:
+            let instructions = readfileAndGetLines(file: "Day1.txt")
+            let solution = Day1().run(instructions: instructions)
+            print("Result for Day 1: " + String(solution))
+            return
+        default:
+            print("No solution for Day " + day)
+        }
+    }
+
+    func readfileAndGetLines(file: String) -> [String] {
+        let contents = try! String(contentsOfFile: file, encoding: .utf8)
+        let parts = contents.split(separator: "\n").map(String.init)
+        return parts
+    }
+}
