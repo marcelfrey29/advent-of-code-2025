@@ -12,6 +12,9 @@ As learning and staying up-to-date is a priority for me, this sounded like a gre
 # Run Application for a Day
 swift run advent-of-code-2025 --day 1
 
+# Measure Performance using `time`
+time swift run advent-of-code-2025 --day 4
+
 # Run Unit Tests
 swift test
 ```
