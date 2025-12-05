@@ -29,6 +29,11 @@ struct advent_of_code_2025: ParsableCommand {
             let solution = Day4().run(lines: instructions)
             print("Result for Day 4: " + String(solution))
             return
+        case 5:
+            let instructions = readfileAndGetLines(file: "Day5.txt")
+            let solution = Day5().run(instructions: instructions)
+            print("Result for Day 5: " + String(solution))
+            return
         default:
             print("No solution for Day " + day)
         }
@@ -36,7 +41,7 @@ struct advent_of_code_2025: ParsableCommand {
 
     func readfileAndGetLines(file: String) -> [String] {
         let contents = try! String(contentsOfFile: file, encoding: .utf8)
-        let parts = contents.split(separator: "\n").map(String.init)
+        let parts = contents.components(separatedBy: "\n")
         return parts
     }
 }
