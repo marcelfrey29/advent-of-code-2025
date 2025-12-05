@@ -35,7 +35,7 @@ public class Day4 {
                 // It's important that we skip the current position here because the current coll doesn't count.
                 //
                 // Iterate the lines -1...+1 (top to bottom)
-                adjacentCheckLoop: for checkRowIndex in -1...1 {
+                for checkRowIndex in -1...1 {
 
                     // And the positions -1...+1 (left to right)
                     for checkColIndex in -1...1 {
@@ -80,8 +80,8 @@ public class Day4 {
                         // `swift run advent-of-code-2025 --day 4  0.17s user 0.05s system 39% cpu 0.564 total`
                         //
                         // Result: Faster execution time and reduced resource consumption 🚀
-                        if accessibleRolls >= 4 {
-                            continue adjacentCheckLoop
+                        if accessibleRolls > 4 {
+                            continue
                         }
                     }
                 }
