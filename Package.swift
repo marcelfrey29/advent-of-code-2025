@@ -5,6 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "advent-of-code-2025",
+    platforms: [.macOS(.v13)],
     dependencies: [
         .package(url: "https://github.com/apple/swift-argument-parser", from: "1.6.2")
     ],
