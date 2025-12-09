@@ -44,6 +44,11 @@ struct advent_of_code_2025: ParsableCommand {
             let solution = Day7().run(instructions: instructions)
             print("Result for Day 7: " + String(solution))
             return
+        case 9:
+            let instructions = readfileAndGetLines(file: "Day9.txt")
+            let solution = Day9().run(instructions: instructions)
+            print("Result for Day 9: " + String(solution))
+            return
         default:
             print("No solution for Day " + day)
         }
